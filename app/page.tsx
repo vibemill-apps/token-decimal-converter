@@ -88,7 +88,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-gray-900 via-slate-800 to-gray-900 text-gray-200 p-4 md:p-8">
+    <main className="min-h-screen bg-gradient-to-br from-gray-900 via-slate-800 to-gray-900 text-gray-100 p-4 md:p-8">
       <div className="max-w-2xl mx-auto space-y-8">
         {/* Header */}
         <header className="text-center space-y-2">
